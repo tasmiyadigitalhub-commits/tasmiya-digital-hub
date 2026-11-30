@@ -11,14 +11,15 @@ export const siteConfig = {
   tagline: "Your Business Deserves a Better Digital Presence.",
   siteUrl: "https://tasmiya-digital-hub.vercel.app",
   defaultTitle:
-    "Tasmiya Digital Hub | Digital Marketing Agency & Website Design",
+    "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
   defaultDescription:
-    "Tasmiya Digital Hub is a digital marketing agency offering website design, SEO services, speed optimization, and social media marketing in Pakistan and globally.",
+    "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, and monthly reports you can actually understand. Start with a free audit.",
   regionsServed: "Pakistan & International",
   audienceSummary:
     "Small businesses, startups, entrepreneurs, local businesses, academies, and international business owners.",
 
   contact: {
+    email: "tasmiyadigitalhub@gmail.com",
     whatsappNumberDisplay: "+92 306 5469314",
     whatsappNumberRaw: "923065469314",
     whatsappDefaultMessage:
@@ -49,6 +50,8 @@ export const siteConfig = {
     { label: "Pricing", href: "/pricing" },
     { label: "Blog", href: "/blog" },
     { label: "Contact Us", href: "/contact" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms of Service", href: "/terms" },
   ],
 } as const;
 

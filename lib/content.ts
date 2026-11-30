@@ -44,6 +44,7 @@ export interface PortfolioProject {
 export interface PricingPackage {
   id: string;
   name: string;
+  priceLabel: string;
   subtitle: string;
   idealFor: string;
   pageLimit: string;
@@ -198,6 +199,24 @@ export const servicesList: ServiceItem[] = [
       "Consistent visual brand direction across web and social posts",
       "Practical monthly publishing workflow recommendations",
     ],
+  },
+  {
+    id: "pinterest-marketing",
+    number: "07",
+    title: "Pinterest Marketing — Our Specialty",
+    shortTitle: "Pinterest Marketing",
+    summary:
+      "Turn pins into website traffic and sales. Our founder grew her own Pinterest account, Fresh Delicious (@freshanddelicious), to 880K+ monthly views using the same Pinterest SEO we now offer as a service.",
+    description:
+      "Pinterest is a visual search engine, not just another social app. We set up keyword-rich boards, design fresh vertical pins (1000×1500), and use Pinterest SEO so your content keeps bringing traffic for months. Every pin links back to your website or product, with analytics reviewed monthly.",
+    idealFor: "Ecommerce stores, bloggers, food & lifestyle brands, and small businesses",
+    deliverables: [
+      "Pinterest Business account setup & website claim",
+      "Keyword research for boards, pins, and profile",
+      "Fresh pin design (vertical 2:3, 1000×1500) with benefit text",
+      "3–5 pin designs per blog post or product",
+      "Monthly analytics: impressions, saves & outbound clicks",
+    ],
     featured: true,
   },
 ];
@@ -347,6 +366,7 @@ export const pricingPackages: PricingPackage[] = [
   {
     id: "starter-website",
     name: "Starter Website",
+    priceLabel: "Starting from PKR 30,000",
     subtitle:
       "For solo founders, local shops, and early-stage businesses establishing credibility online.",
     idealFor: "Entrepreneurs, local businesses, and single-offer launches",
@@ -366,11 +386,12 @@ export const pricingPackages: PricingPackage[] = [
       "Long-form copywriting beyond provided business overview",
       "Paid advertising budget or ongoing monthly retainers",
     ],
-    note: "Quote-based pricing — share your exact page count and content readiness for an itemized estimate.",
+    note: "Starting price shown for transparency — your final price is confirmed after a free audit, before any work begins. No hidden costs.",
   },
   {
     id: "business-website",
     name: "Business Website",
+    priceLabel: "Starting from PKR 50,000",
     subtitle:
       "A complete multi-page digital presence built to showcase services, build trust, and capture enquiries.",
     idealFor:
@@ -392,11 +413,12 @@ export const pricingPackages: PricingPackage[] = [
       "Backend CRM integration unless scoped separately in your quote",
       "Ongoing monthly social media management",
     ],
-    note: "Our recommended quote-based foundation for businesses serving local and international clients.",
+    note: "Our recommended foundation for businesses serving local and international clients. Final price confirmed after a free audit.",
   },
   {
     id: "seo-setup",
     name: "SEO Setup",
+    priceLabel: "Starting from PKR 30,000",
     subtitle:
       "Structured on-page and technical search foundations for new or existing business websites.",
     idealFor: "Businesses with an existing website seeking clean search structure",
@@ -416,9 +438,72 @@ export const pricingPackages: PricingPackage[] = [
       "Full website visual redesign (covered under website packages)",
       "Paid search / Google Ads campaign management",
     ],
-    note: "Available as a standalone quote-based engagement or paired with any website build.",
+    note: "Available as a standalone engagement or paired with any website build. Final price confirmed after a free audit.",
   },
 ];
+
+export interface MonthlyPlan {
+  id: string;
+  name: string;
+  priceLabel: string;
+  subtitle: string;
+  highlighted?: boolean;
+  included: string[];
+}
+
+export const monthlyPlans: MonthlyPlan[] = [
+  {
+    id: "monthly-starter",
+    name: "Starter",
+    priceLabel: "PKR 30,000 / month",
+    subtitle: "One channel, done properly. For businesses starting their online growth.",
+    included: [
+      "Choose one: SEO, Social Media or Pinterest",
+      "Keyword & competitor research",
+      "Monthly content calendar",
+      "On-page basics fixed (titles, meta, headings)",
+      "Simple monthly report",
+    ],
+  },
+  {
+    id: "monthly-growth",
+    name: "Growth",
+    priceLabel: "PKR 50,000 / month",
+    subtitle:
+      "Two channels working together — the combination that brings the fastest early traffic.",
+    highlighted: true,
+    included: [
+      "SEO + Pinterest, or SEO + Social Media",
+      "2 SEO blog posts per month",
+      "3–5 fresh pins per blog post",
+      "Search Console monitoring & fixes",
+      "Monthly report + improvement plan",
+    ],
+  },
+  {
+    id: "monthly-scale",
+    name: "Scale",
+    priceLabel: "PKR 80,000 / month",
+    subtitle: "The full system for businesses ready to grow on every channel at once.",
+    included: [
+      "SEO + Social Media + Pinterest + Content",
+      "4 SEO blog posts per month",
+      "Full content repurposing (blog → social → pins)",
+      "Quarterly strategy review",
+      "Priority support & monthly report",
+    ],
+  },
+];
+
+export const pinterestProof = {
+  accountName: "Fresh Delicious",
+  handle: "@freshanddelicious",
+  url: "https://www.pinterest.com/freshanddelicious/",
+  monthlyViews: "880K+",
+  boardName: "Healthy Salad Recipes",
+  boardPins: "281 pins",
+  note: "Real founder project — grown organically with keyword-based boards and fresh pins. We never invent client results; as real client projects complete, they will be shown here with permission and real numbers.",
+};
 
 export const testimonialPlaceholders: TestimonialPlaceholder[] = [
   {
@@ -456,9 +541,9 @@ export const faqItems: FaqItem[] = [
   },
   {
     id: "faq-2",
-    question: "Why do pricing packages show 'Request a Quote' instead of fixed prices?",
+    question: "How does pricing work? Are the starting prices final?",
     answer:
-      "Every business has different page counts, content readiness, and technical needs. Instead of guessing or displaying misleading flat rates, we discuss your scope first and share a clear, tailored quote before any work begins.",
+      "We publish transparent starting prices (website packages from PKR 30,000; monthly marketing plans PKR 30,000–80,000) so you know the range before we talk. Every business has different page counts and needs, so your exact final price is confirmed after a free audit — before any work begins, with no hidden costs. Overseas clients can be quoted in USD.",
   },
   {
     id: "faq-3",
