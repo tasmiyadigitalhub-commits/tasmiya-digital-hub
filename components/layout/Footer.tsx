@@ -72,6 +72,19 @@ export function Footer() {
                 </p>
               </div>
 
+              <div className="space-y-1">
+                <p className="text-xs text-[#B9AADF]">Email</p>
+                <a
+                  href={`mailto:${siteConfig.contact.email}`}
+                  className="font-semibold text-white transition-colors duration-150 hover:text-[#C6B1F5]"
+                >
+                  {siteConfig.contact.email}
+                </a>
+                <p className="text-xs text-[#B9AADF]">
+                  We reply within 24 hours on every enquiry.
+                </p>
+              </div>
+
               <a
                 href={getWhatsAppHref()}
                 target="_blank"
