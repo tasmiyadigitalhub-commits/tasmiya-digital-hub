@@ -10,6 +10,7 @@ import {
   portfolioProjects,
   testimonialPlaceholders,
   faqItems,
+  pinterestProof,
 } from "@/lib/content";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { SubtleReveal } from "@/components/ui/MotionPrimitives";
@@ -19,23 +20,23 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Website Design Services | Tasmiya Digital Hub",
+    absolute: "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
   },
   description:
-    "Tasmiya Digital Hub offers website design services, SEO, and digital marketing for businesses in Pakistan and international clients. Request a consultation.",
+    "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Website Design Services | Tasmiya Digital Hub",
+    title: "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
     description:
-      "Tasmiya Digital Hub offers website design services, SEO, and digital marketing for businesses in Pakistan and international clients. Request a consultation.",
+      "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
     url: "/",
   },
   twitter: {
-    title: "Website Design Services | Tasmiya Digital Hub",
+    title: "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
     description:
-      "Tasmiya Digital Hub offers website design services, SEO, and digital marketing for businesses in Pakistan and international clients. Request a consultation.",
+      "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
   },
 };
 
@@ -68,13 +69,15 @@ export default function HomePage() {
               </p>
 
               <h1 className="text-[clamp(2.25rem,4vw,3.5rem)] font-bold leading-[1.1] tracking-tight text-white">
-                Website Design Services That Build a Stronger Digital Presence.
+                Affordable SEO, Social Media &amp; Pinterest Marketing for Small
+                Businesses Worldwide — from Pakistan.
               </h1>
 
               <p className="max-w-xl text-base leading-relaxed text-[#D9CEF7] sm:text-lg">
-                As a digital marketing agency serving Pakistan and international
-                founders, Tasmiya Digital Hub delivers fast website design, practical
-                SEO services, and social media marketing built to earn genuine enquiries.
+                Tasmiya Digital Hub helps small businesses and startups get found on
+                Google, turn followers into customers, and turn pins into website
+                traffic — with clear pricing, honest timelines, and monthly reports
+                you can actually understand.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -196,6 +199,77 @@ export default function HomePage() {
                 </div>
               </SubtleReveal>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 2b. Pinterest Proof — Our Specialty */}
+      <section className="border-y border-[#24143D]/10 bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="space-y-5 lg:col-span-7">
+              <p className="text-sm font-semibold text-[#663EC4]">
+                Pinterest — Our Specialty
+              </p>
+              <h2 className="text-3xl font-bold tracking-tight text-[#24143D] sm:text-4xl">
+                The Channel Big Agencies Ignore — and Our Founder Already Knows
+                From the Inside
+              </h2>
+              <p className="text-base leading-relaxed text-[#4A3F61]">
+                Pinterest is a search engine, not just another social app. Our
+                founder grew her own food account, {pinterestProof.accountName} (
+                {pinterestProof.handle}), to {pinterestProof.monthlyViews} monthly
+                views using keyword-based boards and fresh pins — the same Pinterest
+                SEO we now offer as a service for your business.
+              </p>
+              <p className="text-sm leading-relaxed text-[#4A3F61]">
+                {pinterestProof.note}
+              </p>
+              <div className="flex flex-wrap items-center gap-4 pt-1">
+                <a
+                  href={pinterestProof.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[48px] shrink-0 whitespace-nowrap items-center justify-center gap-2 rounded-lg bg-[#24143D] px-6 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#351F59]"
+                >
+                  <span>View the Live Pinterest Account</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+                <Link
+                  href="/contact"
+                  className="inline-flex min-h-[48px] shrink-0 whitespace-nowrap items-center justify-center rounded-lg border border-[#24143D]/20 px-6 py-3 text-sm font-semibold text-[#24143D] transition-colors duration-150 hover:bg-[#F8F7FC]"
+                >
+                  Start With a Free Audit
+                </Link>
+              </div>
+            </div>
+            <div className="grid gap-6 sm:grid-cols-3 lg:col-span-5 lg:grid-cols-1">
+              <div className="rounded-2xl border border-[#24143D]/10 bg-[#F8F7FC] p-7">
+                <p className="text-3xl font-bold tracking-tight text-[#24143D]">
+                  {pinterestProof.monthlyViews}
+                </p>
+                <p className="mt-1 text-sm text-[#4A3F61]">
+                  Monthly views on the founder&apos;s own Pinterest account
+                </p>
+              </div>
+              <div className="rounded-2xl border border-[#24143D]/10 bg-[#F8F7FC] p-7">
+                <p className="text-3xl font-bold tracking-tight text-[#24143D]">
+                  {pinterestProof.boardPins}
+                </p>
+                <p className="mt-1 text-sm text-[#4A3F61]">
+                  On the &ldquo;{pinterestProof.boardName}&rdquo; board — and
+                  growing daily
+                </p>
+              </div>
+              <div className="rounded-2xl border border-[#24143D]/10 bg-[#F8F7FC] p-7">
+                <p className="text-3xl font-bold tracking-tight text-[#24143D]">
+                  1000×1500
+                </p>
+                <p className="mt-1 text-sm text-[#4A3F61]">
+                  Pixel size of every pin — the 2:3 format Pinterest recommends
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

@@ -12,11 +12,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/pricing",
     "/blog",
     "/contact",
+    "/privacy-policy",
+    "/terms",
   ];
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-11-21"),
+    lastModified: new Date("2026-11-30"),
     changeFrequency: route === "" || route === "/blog" ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : 0.8,
   }));

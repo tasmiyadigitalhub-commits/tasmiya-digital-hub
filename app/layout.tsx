@@ -58,7 +58,19 @@ export default function RootLayout({
       "Technical SEO Foundations",
       "Website Speed and Mobile Optimization",
       "Social Media Marketing",
+      "Pinterest Marketing",
+      "Content Creation",
     ],
+    email: siteConfig.contact.email,
+    founder: { "@type": "Person", name: "Tasmiya Fatima" },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Farooqabad",
+      addressRegion: "Punjab",
+      addressCountry: "PK",
+    },
+    priceRange: "PKR 30,000 - 80,000 / month",
+    sameAs: ["https://www.pinterest.com/freshanddelicious/"],
   };
 
   return (
