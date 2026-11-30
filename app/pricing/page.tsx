@@ -1,27 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check, Info, Minus } from "lucide-react";
-import { pricingPackages } from "@/lib/content";
+import { pricingPackages, monthlyPlans } from "@/lib/content";
 import { ConsultationBanner } from "@/components/sections/ConsultationBanner";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Website Design & SEO Services Pricing",
+  title: "Pricing — Website, SEO & Monthly Marketing Plans",
   description:
-    "Compare quote-based website design and SEO services packages from Tasmiya Digital Hub with clear deliverables, page limits, revisions, and exclusions.",
+    "Transparent starting prices from Tasmiya Digital Hub: website packages from PKR 30,000 and monthly SEO, social media & Pinterest plans PKR 30,000–80,000. Final price confirmed after a free audit — no hidden costs.",
   alternates: {
     canonical: "/pricing",
   },
   openGraph: {
-    title: "Website Design & SEO Services Pricing | Tasmiya Digital Hub",
+    title: "Pricing — Website, SEO & Monthly Marketing Plans | Tasmiya Digital Hub",
     description:
-      "Compare quote-based website design and SEO services packages from Tasmiya Digital Hub with clear deliverables, page limits, revisions, and exclusions.",
+      "Transparent starting prices from Tasmiya Digital Hub: website packages from PKR 30,000 and monthly SEO, social media & Pinterest plans PKR 30,000–80,000. Final price confirmed after a free audit — no hidden costs.",
     url: "/pricing",
   },
   twitter: {
-    title: "Website Design & SEO Services Pricing | Tasmiya Digital Hub",
+    title: "Pricing — Website, SEO & Monthly Marketing Plans | Tasmiya Digital Hub",
     description:
-      "Compare quote-based website design and SEO services packages from Tasmiya Digital Hub with clear deliverables, page limits, revisions, and exclusions.",
+      "Transparent starting prices from Tasmiya Digital Hub: website packages from PKR 30,000 and monthly SEO, social media & Pinterest plans PKR 30,000–80,000. Final price confirmed after a free audit — no hidden costs.",
   },
 };
 
@@ -33,15 +33,17 @@ export default function PricingPage() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="max-w-3xl space-y-5">
             <p className="text-sm font-medium text-[#C6B1F5]">
-              Starter Packages · Quote-Based Scope
+              Transparent Starting Prices · Final Quote After Free Audit
             </p>
             <h1 className="text-[clamp(2rem,4vw,3.25rem)] font-bold leading-[1.12] tracking-tight text-white">
-              Transparent Starting Scopes Tailored to Your Business
+              Transparent Starting Prices — No &ldquo;Contact Us for a Mystery
+              Quote&rdquo;
             </h1>
             <p className="text-base leading-relaxed text-[#D9CEF7] sm:text-lg">
-              Every website has different page requirements, language needs, and content
-              readiness. Compare deliverables, page limits, revisions, delivery estimates,
-              and exclusions below, then request a custom quote.
+              Most agencies hide their prices. We publish ours. Compare deliverables,
+              page limits, revisions, delivery estimates, and exclusions below — your
+              exact final price is confirmed after a free audit, before any work
+              begins. Overseas clients: USD quotes available on the free call.
             </p>
           </div>
         </div>
@@ -69,7 +71,7 @@ export default function PricingPage() {
                         pkg.highlighted ? "text-[#C6B1F5]" : "text-[#663EC4]"
                       )}
                     >
-                      {pkg.highlighted ? "Most Comprehensive Foundation" : "Quote-Based Package"}
+                      {pkg.highlighted ? "Most Comprehensive Foundation" : "Website Package"}
                     </p>
                     <h2
                       className={cn(
@@ -79,6 +81,14 @@ export default function PricingPage() {
                     >
                       {pkg.name}
                     </h2>
+                    <p
+                      className={cn(
+                        "text-lg font-bold tracking-tight",
+                        pkg.highlighted ? "text-[#C6B1F5]" : "text-[#663EC4]"
+                      )}
+                    >
+                      {pkg.priceLabel}
+                    </p>
                     <p
                       className={cn(
                         "text-sm leading-relaxed",
@@ -217,6 +227,107 @@ export default function PricingPage() {
             ))}
           </div>
 
+          {/* Monthly Marketing Plans */}
+          <div className="space-y-8">
+            <div className="max-w-2xl space-y-3">
+              <p className="text-sm font-semibold text-[#663EC4]">
+                Monthly Marketing Plans
+              </p>
+              <h2 className="text-3xl font-bold tracking-tight text-[#24143D]">
+                SEO, Social Media &amp; Pinterest — Monthly
+              </h2>
+              <p className="text-base leading-relaxed text-[#4A3F61]">
+                Ongoing growth plans with clear monthly deliverables and a simple
+                report you can actually understand. Final price confirmed after your
+                free audit.
+              </p>
+            </div>
+            <div className="grid gap-8 lg:grid-cols-3">
+              {monthlyPlans.map((plan) => (
+                <article
+                  key={plan.id}
+                  className={cn(
+                    "flex flex-col justify-between rounded-2xl border p-7 sm:p-8",
+                    plan.highlighted
+                      ? "border-[#9875E8] bg-[#24143D] text-[#F8F7FC]"
+                      : "border-[#24143D]/12 bg-white text-[#24143D]"
+                  )}
+                >
+                  <div className="space-y-5">
+                    <div className="space-y-2">
+                      <p
+                        className={cn(
+                          "text-xs font-semibold",
+                          plan.highlighted ? "text-[#C6B1F5]" : "text-[#663EC4]"
+                        )}
+                      >
+                        {plan.highlighted ? "Most Popular" : "Monthly Plan"}
+                      </p>
+                      <h3
+                        className={cn(
+                          "text-2xl font-bold tracking-tight",
+                          plan.highlighted ? "text-white" : "text-[#24143D]"
+                        )}
+                      >
+                        {plan.name}
+                      </h3>
+                      <p
+                        className={cn(
+                          "text-lg font-bold tracking-tight",
+                          plan.highlighted ? "text-[#C6B1F5]" : "text-[#663EC4]"
+                        )}
+                      >
+                        {plan.priceLabel}
+                      </p>
+                      <p
+                        className={cn(
+                          "text-sm leading-relaxed",
+                          plan.highlighted ? "text-[#D9CEF7]" : "text-[#4A3F61]"
+                        )}
+                      >
+                        {plan.subtitle}
+                      </p>
+                    </div>
+                    <ul className="space-y-2.5">
+                      {plan.included.map((feature) => (
+                        <li
+                          key={feature}
+                          className={cn(
+                            "flex items-start gap-2.5 text-sm leading-relaxed",
+                            plan.highlighted ? "text-[#F8F7FC]" : "text-[#24143D]"
+                          )}
+                        >
+                          <Check
+                            className={cn(
+                              "mt-0.5 h-4 w-4 shrink-0",
+                              plan.highlighted ? "text-[#9875E8]" : "text-[#663EC4]"
+                            )}
+                            aria-hidden="true"
+                          />
+                          <span>{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="mt-8 pt-4">
+                    <Link
+                      href={`/contact?package=${encodeURIComponent(plan.id)}`}
+                      className={cn(
+                        "inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors duration-150",
+                        plan.highlighted
+                          ? "bg-[#9875E8] text-[#1B0D30] hover:bg-[#AE91F0]"
+                          : "bg-[#24143D] text-white hover:bg-[#351F59]"
+                      )}
+                    >
+                      <span>Start With a Free Audit</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+
           {/* Quote Policy & Custom Scope Box */}
           <div className="flex items-start gap-4 rounded-2xl border border-[#24143D]/12 bg-white p-7 sm:p-8">
             <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#663EC4]" aria-hidden="true" />
@@ -225,11 +336,11 @@ export default function PricingPage() {
                 How Quoting Works (Pakistan &amp; International Clients)
               </h2>
               <p>
-                We keep pricing quote-based instead of showing arbitrary flat figures so
-                you only pay for the exact pages, revisions, and features your business
-                requires. After a short consultation, we provide a written scope covering
-                deliverables, page limits, exclusions, and timeline. No online payments or
-                automated checkout are processed on this website.
+                Starting prices are published so you know the range before we talk.
+                Because every business needs different pages, revisions, and features,
+                we confirm your exact final price in a written scope after a free
+                audit — before any work begins, with no hidden costs. No online
+                payments or automated checkout are processed on this website.
               </p>
             </div>
           </div>
