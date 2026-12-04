@@ -16,6 +16,9 @@ import { SafeImage } from "@/components/ui/SafeImage";
 import { SubtleReveal } from "@/components/ui/MotionPrimitives";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
 import { ConsultationBanner } from "@/components/sections/ConsultationBanner";
+import QuoteCalculator from "@/components/sections/QuoteCalculator";
+import FreeAuditTool from "@/components/sections/FreeAuditTool";
+import BeforeAfterSlider from "@/components/sections/BeforeAfterSlider";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
@@ -481,6 +484,10 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <BeforeAfterSlider />
+      <QuoteCalculator />
+      <FreeAuditTool />
 
       {/* 7. FAQ Section */}
       <section className="bg-[#F8F7FC] py-20 sm:py-24">
