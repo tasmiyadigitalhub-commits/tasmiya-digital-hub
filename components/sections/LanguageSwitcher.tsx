@@ -68,7 +68,7 @@ export default function LanguageSwitcher() {
   };
 
   return (
-    <div className="fixed bottom-24 right-4 z-50 md:bottom-6 md:right-24">
+    <div className="fixed bottom-4 left-4 z-50 md:bottom-6 md:left-6">
       <div id="google_translate_element" className="hidden" />
       <div className="relative">
         <button
@@ -80,7 +80,7 @@ export default function LanguageSwitcher() {
           🌐 {current} ▾
         </button>
         {open && (
-          <div className="absolute bottom-full right-0 mb-2 w-52 overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-[#24143D]/10">
+          <div className="absolute bottom-full left-0 mb-2 w-52 overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-[#24143D]/10">
             <p className="border-b border-[#24143D]/10 px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#663EC4]">
               10 Languages
             </p>
