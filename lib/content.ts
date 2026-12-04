@@ -206,7 +206,7 @@ export const servicesList: ServiceItem[] = [
     title: "Pinterest Marketing — Our Specialty",
     shortTitle: "Pinterest Marketing",
     summary:
-      "Turn pins into website traffic and sales. Our founder grew her own Pinterest account, Fresh Delicious (@freshanddelicious), to 880K+ monthly views using the same Pinterest SEO we now offer as a service.",
+      "Turn pins into website traffic and sales. Our founder grew her own Pinterest account, Fresh Delicious (@freshanddelicious), to 1.2M+ monthly views using the same Pinterest SEO we now offer as a service.",
     description:
       "Pinterest is a visual search engine, not just another social app. We set up keyword-rich boards, design fresh vertical pins (1000×1500), and use Pinterest SEO so your content keeps bringing traffic for months. Every pin links back to your website or product, with analytics reviewed monthly.",
     idealFor: "Ecommerce stores, bloggers, food & lifestyle brands, and small businesses",
@@ -499,7 +499,7 @@ export const pinterestProof = {
   accountName: "Fresh Delicious",
   handle: "@freshanddelicious",
   url: "https://www.pinterest.com/freshanddelicious/",
-  monthlyViews: "880K+",
+  monthlyViews: "1.2M+",
   boardName: "Healthy Salad Recipes",
   boardPins: "281 pins",
   note: "Real founder project — grown organically with keyword-based boards and fresh pins. We never invent client results; as real client projects complete, they will be shown here with permission and real numbers.",
