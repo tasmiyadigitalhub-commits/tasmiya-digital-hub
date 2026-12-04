@@ -26,9 +26,7 @@ export const siteConfig = {
       "Hello Tasmiya Digital Hub, I am interested in your services.",
     locationDisplay: "Serving Clients in Pakistan & Worldwide (Remote Agency)",
     workingHours: "Remote Consultations by Appointment (Pakistan & Global Time Zones)",
-    formBackendNotice:
-      "Frontend Validation Only: This enquiry form validates your inputs in the browser, but submissions are not sent or delivered until a working backend email or database service is connected. Please use the WhatsApp button for immediate contact.",
-  },
+   },
 
   /**
    * Primary Top-Bar Navigation (visible Home link + 5 core sections)
