@@ -19,6 +19,7 @@ import { ConsultationBanner } from "@/components/sections/ConsultationBanner";
 import QuoteCalculator from "@/components/sections/QuoteCalculator";
 import FreeAuditTool from "@/components/sections/FreeAuditTool";
 import BeforeAfterSlider from "@/components/sections/BeforeAfterSlider";
+import LiveStatsCounter from "@/components/sections/LiveStatsCounter";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
@@ -276,6 +277,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <LiveStatsCounter />
 
       {/* 3. Why Choose Us — White Surface */}
       <section className="border-y border-[#24143D]/10 bg-white py-20 sm:py-24">
