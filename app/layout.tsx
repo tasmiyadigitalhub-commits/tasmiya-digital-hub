@@ -4,6 +4,8 @@ import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { siteConfig } from "@/lib/site-config";
+import LanguageSwitcher from "@/components/sections/LanguageSwitcher";
+import ChatAssistant from "@/components/sections/ChatAssistant";
 
 const displayFont = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -90,6 +92,8 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <LanguageSwitcher />
+        <ChatAssistant />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
