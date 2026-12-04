@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
-import { AlertCircle, CheckCircle2, Info, MessageSquare, Send } from "lucide-react";
+import { AlertCircle, CheckCircle2, MessageSquare, Send } from "lucide-react";
 import { servicesList, pricingPackages } from "@/lib/content";
 import { siteConfig, getWhatsAppHref } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
@@ -101,6 +101,14 @@ export function ContactEnquiryForm() {
     }
 
     setErrors({});
+    const whatsappMessage = `Assalam-o-Alaikum! New enquiry from your website.
+Name: ${fullName.trim()}
+Email: ${email.trim()}
+Phone/WhatsApp: ${whatsapp.trim()}
+Location: ${region}
+Service: ${topic}
+Project details: ${message.trim()}`;
+    window.open(`https://wa.me/923065469314?text=${encodeURIComponent(whatsappMessage)}`, "_blank", "noopener,noreferrer");
     setValidatedData({
       fullName: fullName.trim(),
       email: email.trim(),
@@ -121,7 +129,13 @@ export function ContactEnquiryForm() {
   };
 
   if (validatedData) {
-    const whatsappPrefill = `Hello Tasmiya Digital Hub, I am interested in your services. Name: ${validatedData.fullName}, Topic: ${validatedData.topic}, Location: ${validatedData.region}. Details: ${validatedData.message}`;
+    const whatsappPrefill = `Assalam-o-Alaikum! New enquiry from your website.
+Name: ${validatedData.fullName}
+Email: ${validatedData.email}
+Phone/WhatsApp: ${validatedData.whatsapp}
+Location: ${validatedData.region}
+Service: ${validatedData.topic}
+Project details: ${validatedData.message}`;
 
     return (
       <div
@@ -133,19 +147,16 @@ export function ContactEnquiryForm() {
           <CheckCircle2 className="mt-1 h-6 w-6 shrink-0 text-[#663EC4]" aria-hidden="true" />
           <div className="space-y-4">
             <h2 className="text-2xl font-bold tracking-tight">
-              Form Validated — Not Yet Sent Automatically
+              Opening WhatsApp…
             </h2>
             <p className="text-base leading-relaxed text-[#4A3F61]">
               Thank you, <strong className="text-[#24143D]">{validatedData.fullName}</strong>.
               Your details for <strong className="text-[#24143D]">{validatedData.topic}</strong>{" "}
-              ({validatedData.region}) passed form validation.
+              ({validatedData.region}) are ready to send via WhatsApp.
             </p>
             <div className="rounded-xl border border-[#9875E8]/40 bg-[#F8F7FC] p-4 text-sm leading-relaxed text-[#24143D]">
-              <strong className="font-semibold">Backend Not Connected:</strong> Because no
-              email or database backend is connected yet, this form has{" "}
-              <strong>not delivered</strong> a message automatically. Click the button
-              below to send your validated enquiry straight to our official WhatsApp (
-              {siteConfig.contact.whatsappNumberDisplay}).
+              Opening WhatsApp… your enquiry is ready to send. If WhatsApp did not
+              open, message us at {siteConfig.contact.whatsappNumberDisplay}.
             </div>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
@@ -178,13 +189,10 @@ export function ContactEnquiryForm() {
       aria-label="Project enquiry form"
       className="space-y-6 rounded-2xl border border-[#24143D]/12 bg-white p-7 sm:p-10"
     >
-      {/* Explicit Frontend Validation Notice */}
-      <div className="flex items-start gap-3 rounded-xl border border-[#9875E8]/40 bg-[#F8F7FC] p-4 text-sm text-[#24143D]">
-        <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#663EC4]" aria-hidden="true" />
-        <p className="leading-relaxed">
-          {siteConfig.contact.formBackendNotice}
-        </p>
-      </div>
+      <p className="text-sm leading-relaxed text-[#4A3F61]">
+        Fill the form and it will open in WhatsApp with your details ready to
+        send — we reply within 24 hours.
+      </p>
 
       <div className="grid gap-6 sm:grid-cols-2">
         {/* Full Name */}
@@ -362,10 +370,10 @@ export function ContactEnquiryForm() {
           className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#24143D] px-6 py-3 text-sm font-semibold text-white transition-colors duration-150 hover:bg-[#351F59]"
         >
           <Send className="h-4 w-4" aria-hidden="true" />
-          <span>Validate &amp; Prepare Enquiry</span>
+          <span>Send via WhatsApp</span>
         </button>
         <p className="text-xs text-[#4A3F61]">
-          Does not submit to a backend server yet · Direct WhatsApp works immediately.
+          Opens WhatsApp with your details ready to send · We reply within 24 hours.
         </p>
       </div>
     </form>
