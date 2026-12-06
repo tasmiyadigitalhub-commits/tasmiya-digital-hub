@@ -799,4 +799,179 @@ export const blogArticles: BlogArticle[] = [
     takeaway:
       "Clean, fast, accessible design travels well across borders—earning trust both at home and internationally.",
   },
+  {
+    slug: "how-much-does-a-small-business-website-cost",
+    seoTitle: "How Much Does a Small Business Website Cost in 2026?",
+    metaDescription:
+      "A clear 2026 guide to small business website costs: what affects the price, typical ranges in PKR, hidden costs to watch for, and how to get an exact quote.",
+    title: "How Much Does a Small Business Website Cost in 2026?",
+    excerpt:
+      "Website quotes vary wildly. Here is what actually drives the price, what a small business should expect to pay, and how to avoid surprise costs.",
+    category: "Web Strategy",
+    publishedLabel: "Editorial Guide",
+    readTime: "5 min read",
+    image: siteImages.heroStudio.src,
+    imageAlt: siteImages.heroStudio.alt,
+    sections: [
+      {
+        heading: "Why Website Quotes Vary So Much",
+        paragraphs: [
+          "Ask three agencies what a website costs and you may get three very different numbers. That is not always dishonesty — a website is not one fixed product. The price depends on how many pages you need, how custom the design is, and what the site has to do for your business.",
+          "A one-page site that simply lists your services and contact details costs far less than a multi-page website with a blog, online booking, or a product catalogue. The first question to ask any developer is not \"how much?\" but \"what exactly is included?\"",
+        ],
+      },
+      {
+        heading: "The Main Factors That Affect Website Cost",
+        paragraphs: [
+          "Most quotes are built from the same ingredients. Understanding them helps you compare offers fairly:",
+        ],
+        bullets: [
+          "Number of pages: a 1–3 page starter site costs less than a full 5–8 page business website with About, Services, Portfolio, Blog, and Contact pages.",
+          "Design: a clean, structured layout tailored to your brand costs less than heavy animations or fully custom illustrations.",
+          "Features: enquiry forms and WhatsApp buttons are standard; online payments, user logins, and booking systems add cost.",
+          "SEO setup: page titles, meta descriptions, headings, sitemaps, and mobile speed tuning should be included from day one — not sold later as an extra.",
+          "Content: if you provide your own text and photos, the build is faster and cheaper than asking the agency to write everything.",
+        ],
+      },
+      {
+        heading: "What a Small Business Website Costs With Us",
+        paragraphs: [
+          "At Tasmiya Digital Hub we publish transparent starting prices so you know the range before we talk. A Starter Website (1–3 core pages, mobile-optimized, with essential on-page SEO and a WhatsApp enquiry button) starts from PKR 30,000. A complete Business Website (5–8 pages with on-page and technical SEO foundations, speed tuning, and cross-device testing) starts from PKR 50,000. An SEO Setup for an existing website — fixing titles, headings, sitemap, and internal links across up to 10 pages — starts from PKR 30,000.",
+          "Every project is different, so your exact final price is confirmed after a free audit, before any work begins. There are no hidden costs added later.",
+        ],
+      },
+      {
+        heading: "Hidden Costs to Watch For",
+        paragraphs: [
+          "Whichever agency you choose, budget for a few running costs that sit outside the build price:",
+        ],
+        bullets: [
+          "Domain name: your web address (for example yourbusiness.com) is renewed yearly and usually costs a small annual fee.",
+          "Hosting: the service that keeps your website online. Modern hosting for a small business site is inexpensive.",
+          "Ongoing marketing: a website alone does not bring customers. SEO, social media, or Pinterest marketing plans typically run monthly — ours range from PKR 30,000 to PKR 80,000 per month depending on how many channels you use.",
+        ],
+      },
+      {
+        heading: "Why the Cheapest Website Often Costs More Later",
+        paragraphs: [
+          "A very cheap website usually skips the things that make a site work: mobile layout, search-friendly structure, and fast loading. Fixing those later — or rebuilding from scratch — costs more than building properly the first time. A website that customers cannot open on their phones, or that Google cannot understand, does not bring enquiries no matter how little it cost.",
+        ],
+      },
+      {
+        heading: "How to Get an Exact Quote",
+        paragraphs: [
+          "The fastest way to know your real price is a short conversation about your pages, features, and goals. We start every project with a free audit of your current online presence, then confirm one clear price before work begins — so you can decide with full information and no pressure.",
+        ],
+      },
+    ],
+    internalLinks: [
+      {
+        label: "See Our Website Packages and Starting Prices",
+        href: "/pricing",
+        context: "Compare Starter, Business, and SEO Setup scopes side by side.",
+      },
+      {
+        label: "Professional Business Website Design",
+        href: "/services#business-website-design",
+        context: "See exactly what is included in a business website build.",
+      },
+      {
+        label: "Request a Free Audit and Exact Quote",
+        href: "/contact",
+        context: "Tell us about your business and get one clear price.",
+      },
+    ],
+    takeaway:
+      "Budget for pages, features, and proper SEO setup — not just a homepage. A transparent starting price, confirmed after a free audit, protects you from surprise costs.",
+  },
+  {
+    slug: "why-bakeries-and-cafes-need-a-website-with-online-ordering",
+    seoTitle: "Why Your Bakery or Cafe Needs a Website With Online Ordering",
+    metaDescription:
+      "Customers search Google before they visit. Learn why bakeries and cafes need a website with a clear menu, prices, and online ordering or pre-orders.",
+    title: "Why Your Bakery or Cafe Needs a Website With Online Ordering",
+    excerpt:
+      "Your customers check menus, prices, and opening hours on their phones before they ever walk in. Here is how a simple website turns searches into orders.",
+    category: "Web Strategy",
+    publishedLabel: "Editorial Guide",
+    readTime: "5 min read",
+    image: siteImages.mobileOptimization.src,
+    imageAlt: siteImages.mobileOptimization.alt,
+    sections: [
+      {
+        heading: "Customers Search Before They Visit",
+        paragraphs: [
+          "When someone wants a birthday cake, a weekend brunch, or a quick coffee, their first step is usually a phone search: \"bakery near me\", \"cafe menu\", \"cake order online\". If your bakery or cafe has no website — or only a social media page with outdated photos — those customers find a competitor instead.",
+          "A website is the one place online that you fully control: your menu, your prices, your opening hours, and your ordering options, all in one clear page that Google can find and customers can trust.",
+        ],
+      },
+      {
+        heading: "A Clear Menu With Prices Builds Trust",
+        paragraphs: [
+          "The most common reason visitors leave a food business page is missing information. People want to know what you serve and what it costs before they visit or order. A simple, readable menu page — updated when prices change — answers those questions instantly and saves your staff from answering the same questions on the phone all day.",
+        ],
+        bullets: [
+          "Show your full menu with prices, not just photos of a printed board.",
+          "Mark bestsellers, seasonal items, and dietary options (gluten-free, eggless, sugar-free) clearly.",
+          "Keep opening hours and your exact location correct — mismatched hours are a top reason customers turn away.",
+        ],
+      },
+      {
+        heading: "Online Ordering and Pre-Orders Capture Sales You Would Miss",
+        paragraphs: [
+          "Many bakery sales are planned: birthday cakes, office orders, weekend pastry boxes. If ordering requires a phone call during busy hours, some customers simply give up. A website with an order or pre-order form lets customers place orders any time — including late at night when they are planning tomorrow's event.",
+          "You do not need a complex e-commerce system to start. Many small bakeries and cafes begin with a simple order form or a WhatsApp order button connected to the menu, then add full online payment later as orders grow.",
+        ],
+      },
+      {
+        heading: "Google Finds Websites, Not Just Social Pages",
+        paragraphs: [
+          "Social media pages are useful, but they are hard for Google to rank for searches like \"best bakery in [your city]\" or \"order cake online near me\". A website with proper page titles, headings, and your location details gives Google exactly what it needs to show your business in local search results — where hungry customers are actively looking to buy.",
+        ],
+      },
+      {
+        heading: "What a Good Bakery or Cafe Website Includes",
+        paragraphs: [
+          "You do not need anything complicated. A practical small food-business website usually has:",
+        ],
+        bullets: [
+          "A homepage with your best photos, location, and opening hours above the fold.",
+          "A menu page with clear prices that is easy to read on mobile phones.",
+          "An order or pre-order form, or a WhatsApp button for quick orders.",
+          "A gallery of cakes and dishes that loads fast on mobile connections.",
+          "Basic SEO setup so Google understands your menu, location, and services.",
+        ],
+      },
+      {
+        heading: "Start Simple, Grow When Orders Grow",
+        paragraphs: [
+          "A starter website with a menu, prices, and a WhatsApp order button can be live quickly and costs far less than most owners expect. Once online orders become a regular part of your sales, you can add online payments, delivery options, and seasonal landing pages for Eid, wedding season, or other busy periods.",
+        ],
+      },
+    ],
+    internalLinks: [
+      {
+        label: "Professional Business Website Design",
+        href: "/services#business-website-design",
+        context: "See how we build menu and enquiry pages for local businesses.",
+      },
+      {
+        label: "Landing Page Design for Seasonal Offers",
+        href: "/services#landing-page-design",
+        context: "Promote Eid boxes, wedding cakes, or weekend specials with a focused page.",
+      },
+      {
+        label: "See Website Packages and Starting Prices",
+        href: "/pricing",
+        context: "Starter websites begin from PKR 30,000 with transparent scope.",
+      },
+      {
+        label: "Request a Free Audit of Your Current Presence",
+        href: "/contact",
+        context: "We will check how customers currently find your bakery or cafe.",
+      },
+    ],
+    takeaway:
+      "A clear menu with prices, correct hours, and a simple way to order turns Google searches into real orders — and it can start with a simple, affordable website.",
+  },
 ];

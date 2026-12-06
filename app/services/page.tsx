@@ -9,20 +9,20 @@ export const metadata: Metadata = {
     absolute: "Website Design Services in Pakistan | Tasmiya Digital Hub",
   },
   description:
-    "Professional website design services in Pakistan, landing pages, SEO setup, mobile speed optimization, and social media marketing by Tasmiya Digital Hub.",
+    "Website design services in Pakistan from PKR 30,000 — business websites, landing pages, SEO setup, mobile speed optimization, social media & Pinterest marketing by Tasmiya Digital Hub.",
   alternates: {
     canonical: "/services",
   },
   openGraph: {
     title: "Website Design Services in Pakistan | Tasmiya Digital Hub",
     description:
-      "Professional website design services in Pakistan, landing pages, SEO setup, mobile speed optimization, and social media marketing by Tasmiya Digital Hub.",
+      "Website design services in Pakistan from PKR 30,000 — business websites, landing pages, SEO setup, mobile speed optimization, social media & Pinterest marketing by Tasmiya Digital Hub.",
     url: "/services",
   },
   twitter: {
     title: "Website Design Services in Pakistan | Tasmiya Digital Hub",
     description:
-      "Professional website design services in Pakistan, landing pages, SEO setup, mobile speed optimization, and social media marketing by Tasmiya Digital Hub.",
+      "Website design services in Pakistan from PKR 30,000 — business websites, landing pages, SEO setup, mobile speed optimization, social media & Pinterest marketing by Tasmiya Digital Hub.",
   },
 };
 

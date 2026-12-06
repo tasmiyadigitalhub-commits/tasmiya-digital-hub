@@ -11,6 +11,7 @@ import {
   testimonialPlaceholders,
   faqItems,
   pinterestProof,
+  blogArticles,
 } from "@/lib/content";
 import { SafeImage } from "@/components/ui/SafeImage";
 import { SubtleReveal } from "@/components/ui/MotionPrimitives";
@@ -24,28 +25,38 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
+    absolute:
+      "Website Design & Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
   },
   description:
-    "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
+    "Affordable website design, SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
+    title:
+      "Website Design & Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
     description:
-      "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
+      "Affordable website design, SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
     url: "/",
   },
   twitter: {
-    title: "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
+    title:
+      "Website Design & Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
     description:
-      "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
+      "Affordable website design, SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
   },
 };
 
 export default function HomePage() {
   const featuredProject = portfolioProjects[0];
+
+  const featuredArticles = blogArticles.filter((article) =>
+    [
+      "how-much-does-a-small-business-website-cost",
+      "why-bakeries-and-cafes-need-a-website-with-online-ordering",
+    ].includes(article.slug)
+  );
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -491,6 +502,49 @@ export default function HomePage() {
       <BeforeAfterSlider />
       <QuoteCalculator />
       <FreeAuditTool />
+
+      {/* From the Blog */}
+      <section className="bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="mb-10 space-y-3">
+            <p className="text-sm font-semibold text-[#663EC4]">From the Blog</p>
+            <h2 className="text-3xl font-bold tracking-tight text-[#24143D] sm:text-4xl">
+              Practical Guides for Small Businesses
+            </h2>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2">
+            {featuredArticles.map((article) => (
+              <article
+                key={article.slug}
+                className="flex flex-col justify-between rounded-2xl border border-[#24143D]/12 bg-[#F8F7FC] p-7"
+              >
+                <div className="space-y-3">
+                  <p className="text-xs font-semibold text-[#663EC4]">
+                    {article.category} · {article.readTime}
+                  </p>
+                  <h3 className="text-xl font-bold tracking-tight text-[#24143D]">
+                    {article.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-[#4A3F61]">
+                    {article.excerpt}
+                  </p>
+                </div>
+
+                <div className="mt-6 border-t border-[#24143D]/10 pt-4">
+                  <Link
+                    href={`/blog/${article.slug}`}
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#663EC4] transition-colors duration-150 hover:text-[#24143D]"
+                  >
+                    <span>Read Article</span>
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 7. FAQ Section */}
       <section className="bg-[#F8F7FC] py-20 sm:py-24">

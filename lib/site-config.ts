@@ -11,9 +11,9 @@ export const siteConfig = {
   tagline: "Your Business Deserves a Better Digital Presence.",
   siteUrl: "https://tasmiya-digital-hub.vercel.app",
   defaultTitle:
-    "Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
+    "Website Design & Digital Marketing Agency in Pakistan | Tasmiya Digital Hub",
   defaultDescription:
-    "Affordable SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, and monthly reports you can actually understand. Start with a free audit.",
+    "Affordable website design, SEO, social media & Pinterest marketing for small businesses worldwide — from Pakistan. Transparent starting prices, honest timelines, monthly reports. Start with a free audit.",
   regionsServed: "Pakistan & International",
   audienceSummary:
     "Small businesses, startups, entrepreneurs, local businesses, academies, and international business owners.",

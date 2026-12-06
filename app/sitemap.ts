@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-11-30"),
+    lastModified: new Date("2026-12-06"),
     changeFrequency: route === "" || route === "/blog" ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : 0.8,
   }));
@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogEntries: MetadataRoute.Sitemap = blogArticles.map((article) => ({
     url: `${baseUrl}/blog/${article.slug}`,
-    lastModified: new Date("2026-11-21"),
+    lastModified: new Date("2026-12-06"),
     changeFrequency: "monthly",
     priority: 0.7,
   }));
