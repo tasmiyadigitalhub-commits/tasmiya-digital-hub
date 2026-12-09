@@ -501,7 +501,7 @@ export const pinterestProof = {
   url: "https://www.pinterest.com/freshanddelicious/",
   monthlyViews: "1.2M+",
   boardName: "Healthy Salad Recipes",
-  boardPins: "281 pins",
+  boardPins: "420 pins",
   note: "Real founder project — grown organically with keyword-based boards and fresh pins. We never invent client results; as real client projects complete, they will be shown here with permission and real numbers.",
 };
 
