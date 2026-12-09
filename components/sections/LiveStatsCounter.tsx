@@ -30,7 +30,13 @@ function useCountUp(target: number, active: boolean, decimals = 0) {
       if (progress < 1) frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
+    // Safety net: if animation frames stall (background tab, throttled
+    // browser), land on the real value anyway — never leave a 0 showing.
+    const fallback = window.setTimeout(() => setCurrent(target), duration + 200);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.clearTimeout(fallback);
+    };
   }, [active, target, decimals]);
   return current;
 }
@@ -55,17 +61,47 @@ export default function LiveStatsCounter() {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+
+    // 1. Already in view when the page loads? Start the count-up at once
+    // instead of waiting for an observer callback.
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      setActive(true);
+      return;
+    }
+
+    // 2. No IntersectionObserver support (very old browser)? Show the real
+    // numbers immediately rather than 0s.
+    if (typeof IntersectionObserver === "undefined") {
+      setActive(true);
+      return;
+    }
+
+    let fallback = 0;
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries[0]?.isIntersecting) {
           setActive(true);
+          window.clearTimeout(fallback);
           observer.disconnect();
         }
       },
-      { threshold: 0.3 }
+      // Low threshold: this strip is tall on small screens (four stacked
+      // cards), so 30% of it may never be visible at once in a short
+      // viewport — the old threshold could miss it entirely.
+      { threshold: 0.1 }
     );
     observer.observe(el);
-    return () => observer.disconnect();
+
+    // 3. Safety net: if the observer never fires for any reason (browser
+    // quirk, hidden tab, unusual viewport), the real numbers still appear
+    // within 3 seconds of page load — the strip can never stay stuck at 0.
+    fallback = window.setTimeout(() => setActive(true), 3000);
+
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(fallback);
+    };
   }, []);
 
   return (

@@ -21,6 +21,8 @@ import QuoteCalculator from "@/components/sections/QuoteCalculator";
 import FreeAuditTool from "@/components/sections/FreeAuditTool";
 import BeforeAfterSlider from "@/components/sections/BeforeAfterSlider";
 import LiveStatsCounter from "@/components/sections/LiveStatsCounter";
+import StartHerePaths from "@/components/sections/StartHerePaths";
+import FreeChecklist from "@/components/sections/FreeChecklist";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
@@ -157,6 +159,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <StartHerePaths />
 
       {/* 2. Services Preview — Soft White #F8F7FC */}
       <section className="bg-[#F8F7FC] py-20 sm:py-24">
@@ -502,6 +506,7 @@ export default function HomePage() {
       <BeforeAfterSlider />
       <QuoteCalculator />
       <FreeAuditTool />
+      <FreeChecklist />
 
       {/* From the Blog */}
       <section className="bg-white py-20 sm:py-24">
