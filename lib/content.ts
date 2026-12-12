@@ -974,4 +974,196 @@ export const blogArticles: BlogArticle[] = [
     takeaway:
       "A clear menu with prices, correct hours, and a simple way to order turns Google searches into real orders — and it can start with a simple, affordable website.",
   },
+  {
+    slug: "pinterest-marketing-for-small-businesses",
+    seoTitle: "Pinterest Marketing for Small Businesses: Turn Pins Into Customers",
+    metaDescription:
+      "A practical guide to Pinterest marketing for small businesses: business account setup, boards, fresh pins, keyword descriptions, and links that bring customers.",
+    title: "Pinterest Marketing for Small Businesses: How to Turn Pins Into Customers",
+    excerpt:
+      "Pinterest is a search engine, not just a social app. Here is the step-by-step system small businesses can use to turn pins into website visits and customers.",
+    category: "Pinterest Marketing",
+    publishedLabel: "By Tasmiya Fatima · 12 December 2026",
+    readTime: "6 min read",
+    image: siteImages.seoWorkspace.src,
+    imageAlt: siteImages.seoWorkspace.alt,
+    sections: [
+      {
+        heading: "Why Pinterest Works Differently From Other Social Platforms",
+        paragraphs: [
+          "Most social media posts disappear within a day. Pinterest works differently: it is a visual search engine. People open Pinterest when they are planning something — a meal, a wedding, a home makeover, a gift — and they search with buying intent. A helpful pin can keep appearing in search results for months, quietly sending visitors to your website long after you published it.",
+          "That long life is what makes Pinterest valuable for small businesses. You do not need a huge following to be found. You need useful pins, described with the words customers actually search for, linked to pages that help them take the next step.",
+        ],
+      },
+      {
+        heading: "Step 1: Set Up a Pinterest Business Account Properly",
+        paragraphs: [
+          "Start with a free Pinterest business account, not a personal profile. A business account gives you analytics, the option to claim your website, and access to advertising tools later if you want them. Claim your website in settings so Pinterest connects your pins to your domain and shows your profile photo and name on pins saved from your site.",
+          "Complete your profile like a shop sign: a clear profile photo or logo, your business name, and a short description that says what you sell, who it is for, and where you are based. Every pin you publish carries this identity, so make it easy to trust at a glance.",
+        ],
+      },
+      {
+        heading: "Step 2: Build Boards Around What Customers Search For",
+        paragraphs: [
+          "Boards are how Pinterest understands what your account is about. Create boards around customer searches, not around your internal categories. A bakery might have boards for birthday cake ideas, easy breakfast recipes, and wedding cake designs — phrases people genuinely type into Pinterest search.",
+        ],
+        bullets: [
+          "Name each board with a clear search phrase, not a clever or vague title.",
+          "Write a short board description using related keywords naturally.",
+          "Start with 5–8 focused boards rather than dozens of empty ones.",
+          "Pin your own content first, then add a few relevant pins from others to fill each board.",
+        ],
+      },
+      {
+        heading: "Step 3: Publish Fresh Pins Consistently",
+        paragraphs: [
+          "Pinterest rewards fresh content: new images and new ideas, published regularly. A simple, appetising photo with a clear title outperforms a polished graphic with no useful information. Vertical images (roughly 2:3 ratio) take up more space in the feed and are easier to read on phones, where most Pinterest browsing happens.",
+          "Consistency matters more than volume. A small business that publishes a few quality pins every week, every week, will usually outperform one that uploads fifty pins in a day and then goes silent for a month. Build pinning into your weekly routine the same way you would post on Instagram or Facebook.",
+        ],
+      },
+      {
+        heading: "Step 4: Write Keyword-Rich Titles and Descriptions",
+        paragraphs: [
+          "Pinterest reads your pin title and description to decide which searches it belongs in. Write titles the way a customer would search: \"Easy Cucumber and Egg Salad for Breakfast\" tells Pinterest far more than \"Yummy Salad!\". Use simple, specific words and include the main keyword near the start of the title.",
+          "In the description, write two or three natural sentences explaining what the pin shows, who it helps, and what the reader will find when they click. Mention related phrases once, naturally — keyword stuffing makes descriptions unreadable and does not help rankings.",
+        ],
+      },
+      {
+        heading: "Step 5: Link Every Pin to a Useful Page",
+        paragraphs: [
+          "A pin without a destination link is a dead end. Every pin should lead somewhere useful: a product page, a recipe or guide, a service page, or a booking page. The landing page must match the pin's promise — if the pin shows a specific product or idea, the page should show that same product or idea immediately, with a clear price or next step.",
+          "This is where many businesses lose the sale. The pin does its job, the customer clicks, and then they land on a homepage with no prices and no obvious way to order. A clear page with prices, details, and one obvious action — order, book, or message — turns Pinterest traffic into enquiries.",
+        ],
+      },
+      {
+        heading: "What Consistent Pinning Can Do: A Real Example",
+        paragraphs: [
+          "At Tasmiya Digital Hub we practise this on our own food brand, Fresh Delicious (@freshanddelicious). By publishing fresh, simple food pins every day — each one linked to the kitchen tool that makes the pictured dish — the account has grown to 1.2 million monthly views. The pins that perform best are not fancy: simple breakfasts and everyday salads with clear, searchable titles.",
+          "Your business does not need millions of views to benefit. Even a steady stream of the right visitors — people actively planning to buy what you sell — can become your most reliable source of website traffic.",
+        ],
+      },
+      {
+        heading: "Start With One Board and One Offer",
+        paragraphs: [
+          "You do not need to do everything at once. Claim your website, create your first few boards, and publish fresh pins that link to one clear offer page. Review your Pinterest analytics monthly to see which pins earn saves and outbound clicks, then make more of what works.",
+          "If you would like help setting up Pinterest marketing for your business — or a free audit of how customers currently find you online — get in touch and we will map out the first steps together.",
+        ],
+      },
+    ],
+    internalLinks: [
+      {
+        label: "Explore Our Marketing Services",
+        href: "/services",
+        context: "Pinterest marketing, social media, SEO, and website design for small businesses.",
+      },
+      {
+        label: "See Monthly Marketing Plans and Prices",
+        href: "/pricing",
+        context: "Transparent monthly plans from PKR 30,000, confirmed after a free audit.",
+      },
+      {
+        label: "Request a Free Audit of Your Online Presence",
+        href: "/contact",
+        context: "Tell us about your business and get clear, practical next steps.",
+      },
+    ],
+    takeaway:
+      "Pinterest rewards useful, searchable, fresh pins linked to clear pages. Set up properly and pin consistently, and it becomes a long-term source of customers — not just views.",
+  },
+  {
+    slug: "meta-ads-for-small-businesses-cost-and-setup",
+    seoTitle: "Meta Ads for Small Businesses: Costs and How to Start in 2026",
+    metaDescription:
+      "What Meta Ads cost for a small business, realistic starting budgets, step-by-step setup (Business Manager, pixel, audience, creative), and mistakes to avoid.",
+    title: "Meta Ads for Small Businesses: What They Cost and How to Start",
+    excerpt:
+      "Facebook and Instagram ads can bring customers quickly — or waste money just as fast. Here is what Meta Ads realistically cost and how to set up your first campaign properly.",
+    category: "Meta Ads",
+    publishedLabel: "By Tasmiya Fatima · 12 December 2026",
+    readTime: "6 min read",
+    image: siteImages.agencyStudio.src,
+    imageAlt: siteImages.agencyStudio.alt,
+    sections: [
+      {
+        heading: "What Meta Ads Actually Are",
+        paragraphs: [
+          "Meta Ads are the paid advertisements that run across Facebook, Instagram, Messenger, and Meta's partner apps. You create them in Meta Ads Manager, choose who should see them — by location, age, interests, or behaviour — and pay when people see or click your ad.",
+          "Unlike posting on your page and hoping followers see it, Meta Ads let a small business put a specific offer in front of a specific audience: people near your shop, people interested in your service, or people who already visited your website. That targeting is why Meta Ads are often the fastest way to test whether an offer attracts customers.",
+        ],
+      },
+      {
+        heading: "What Meta Ads Cost for a Small Business",
+        paragraphs: [
+          "There is no fixed price for Meta Ads — you set the budget, and costs depend on your country, industry, audience size, and how competitive your market is. The figures below are general guidance for planning, not guarantees of results:",
+        ],
+        bullets: [
+          "Testing budget: many small businesses start testing with roughly PKR 1,000–3,000 per day in Pakistan, or around USD 5–20 per day in the US and UK, for one to two weeks.",
+          "Cost per click: this varies widely — a click might cost a few rupees in a local market or several dollars in a competitive industry like legal or finance.",
+          "Management: if an agency or freelancer runs your ads, their fee is separate from the ad budget you pay Meta. Always ask what is included.",
+          "Creative: you need at least one clear image or short video. Simple, honest creative made on a phone often works well for local businesses.",
+        ],
+      },
+      {
+        heading: "Before You Spend: Fix the Destination First",
+        paragraphs: [
+          "Ads amplify whatever they point to. If your ad sends people to a slow page with no prices and no clear way to contact you, you will pay for clicks that never become customers. Before launching, make sure the destination — your website, landing page, or WhatsApp — loads fast on mobile, shows the offer and price clearly, and has one obvious next step.",
+          "This single check saves more money than any targeting trick. A clear page converts; a confusing page just makes your ads look like they do not work.",
+        ],
+      },
+      {
+        heading: "How to Set Up Your First Campaign",
+        paragraphs: [
+          "A clean setup takes an afternoon and prevents most beginner problems. Work through these steps in order:",
+        ],
+        bullets: [
+          "Create a Meta Business Manager account and add your Facebook Page and Instagram account to it, so everything is owned by your business — not by an employee or freelancer.",
+          "Install the Meta Pixel on your website. The pixel records visits and actions (such as enquiries or purchases) so you can measure results and retarget visitors later.",
+          "Choose one clear objective per campaign — for most small businesses that is leads, messages, or sales, not vague \"engagement\".",
+          "Define a focused audience: your city or service area first, then age and interests that match your real customers. Narrow and relevant beats broad and cheap.",
+          "Prepare two or three ad creatives with different images or headlines, so you can see which message your customers respond to.",
+          "Set a daily budget you can afford for at least two weeks. Ads need time and data before you can judge them fairly.",
+        ],
+      },
+      {
+        heading: "Common Mistakes That Waste Ad Budget",
+        paragraphs: [
+          "Most wasted ad spend comes from a handful of repeatable mistakes:",
+        ],
+        bullets: [
+          "Boosting random page posts instead of building a proper campaign with an objective and audience.",
+          "Targeting a whole country when the business only serves one city.",
+          "Sending clicks to a homepage instead of a page about the exact offer in the ad.",
+          "Changing budgets, audiences, and creative every day, so the campaign never gathers enough data to learn.",
+          "Judging ads by likes instead of enquiries, calls, and sales.",
+          "Running ads with no pixel, leaving no way to measure or retarget the people who showed interest.",
+        ],
+      },
+      {
+        heading: "When to Get Help With Meta Ads",
+        paragraphs: [
+          "If you have a clear offer, a page that converts, and a test budget, you can absolutely start Meta Ads yourself using the steps above. Get help when you are spending consistently but cannot tell which ads produce customers, when setup issues (pixel, Business Manager, account restrictions) block you, or when your time is better spent serving the customers the ads bring in.",
+          "At Tasmiya Digital Hub, Meta Ads setup and management is one of our services for small businesses, alongside website design, Pinterest marketing, and SEO. We start with a free audit of your current presence, then confirm a clear plan and price before any work begins — no pressure and no hidden costs.",
+        ],
+      },
+    ],
+    internalLinks: [
+      {
+        label: "Explore Our Marketing Services",
+        href: "/services",
+        context: "Meta Ads, Pinterest marketing, social media, SEO, and website design.",
+      },
+      {
+        label: "See Monthly Marketing Plans and Prices",
+        href: "/pricing",
+        context: "Transparent monthly plans from PKR 30,000, confirmed after a free audit.",
+      },
+      {
+        label: "Request a Free Audit Before You Spend on Ads",
+        href: "/contact",
+        context: "We will check your page, offer, and setup readiness first.",
+      },
+    ],
+    takeaway:
+      "Meta Ads work when the offer is clear, the destination page converts, and the campaign is set up properly. Start with a small test budget, measure enquiries — not likes — and scale what proves itself.",
+  },
 ];
