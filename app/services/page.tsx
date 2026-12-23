@@ -6,23 +6,23 @@ import { ConsultationBanner } from "@/components/sections/ConsultationBanner";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Website Design Services in Pakistan | Tasmiya Digital Hub",
+    absolute: "Small Business Website Design & Pinterest Marketing Services | Tasmiya Digital Hub",
   },
   description:
-    "Website design services in Pakistan from PKR 30,000 — business websites, landing pages, SEO setup, mobile speed optimization, social media & Pinterest marketing by Tasmiya Digital Hub.",
+    "Small business website design, Pinterest marketing, SEO, social media and Meta Ads services for businesses in Pakistan and worldwide — transparent prices from PKR 30,000, start with a free audit.",
   alternates: {
     canonical: "/services",
   },
   openGraph: {
-    title: "Website Design Services in Pakistan | Tasmiya Digital Hub",
+    title: "Small Business Website Design & Pinterest Marketing Services | Tasmiya Digital Hub",
     description:
-      "Website design services in Pakistan from PKR 30,000 — business websites, landing pages, SEO setup, mobile speed optimization, social media & Pinterest marketing by Tasmiya Digital Hub.",
+      "Small business website design, Pinterest marketing, SEO, social media and Meta Ads services for businesses in Pakistan and worldwide — transparent prices from PKR 30,000, start with a free audit.",
     url: "/services",
   },
   twitter: {
-    title: "Website Design Services in Pakistan | Tasmiya Digital Hub",
+    title: "Small Business Website Design & Pinterest Marketing Services | Tasmiya Digital Hub",
     description:
-      "Website design services in Pakistan from PKR 30,000 — business websites, landing pages, SEO setup, mobile speed optimization, social media & Pinterest marketing by Tasmiya Digital Hub.",
+      "Small business website design, Pinterest marketing, SEO, social media and Meta Ads services for businesses in Pakistan and worldwide — transparent prices from PKR 30,000, start with a free audit.",
   },
 };
 
